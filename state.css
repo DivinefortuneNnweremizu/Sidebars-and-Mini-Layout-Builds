@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #111827;
+  color: #e5e7eb;
+}
+
+.entire-screen {
+  max-width: 40rem;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: #1f2937;
+  border-radius: 0.5rem;
+}
+
+.add-members-container {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.team-icon {
+  margin-bottom: 1rem;
+}
+
+.team-icon .material-symbols-outlined {
+  font-size: 3rem;
+  color: #9ca3af;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f9fafb;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #d1d5db;
+}
+
+.input-container {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.input-field {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid #ffffff1a;
+  background-color: #111827;
+  color: #6366f1;
+}
+
+.input-field::placeholder {
+  color: #9ca3af;
+}
+
+.invite-button {
+  background-color: #6366f1;
+  color: #fff;
+  padding: 0 1.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.invite-button:hover {
+  background-color: #4f46e5;
+}
+
+.team-members-title {
+  margin: 2rem 0 1rem 0;
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.team-members {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.members-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #374151;
+}
+
+.member-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name-and-profession .name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.name-and-profession .profession {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.invite-action {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  color: #e5e7eb;
+  font-weight: 500;
+}
+
+.invite-action .material-symbols-outlined {
+  font-size: 1.25rem;
+  color: #9ca3af;
+}
